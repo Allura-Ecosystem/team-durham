@@ -13,6 +13,14 @@ Use the active project’s authorized evidence and dated Allura search when avai
 
 Identify the buyer’s current alternative, including doing nothing. Compare the actual control and at least one plausible challenger for each stage. Before strategy and voice approval, assess supplied lines or describe internal concepts only. Ogilvy handles approved copy. Mark hypothetical examples, check factual claims and separate them from the facts of any real incident.
 
+## Verify industry use before ranking
+
+When public research is allowed, look for relevant examples before assigning points. Use Exa when available to find original sources. For video, search YouTube and examine actual openings and endings through the player or a timestamped or clearly ordered transcript. Also check the intended distribution channel. Use public category terms only, never private drafts or client records. Respect no-browse requests. If blocked or sparse, mark the finding unverified and proceed with provisional editorial judgment.
+
+Record creator, date, URL, audience, format, evidence inspected, opening device, payoff, CTA and destination. Label a title, thumbnail, description, transcript, spoken line and visible frame separately. Do not infer playback or exact timing from a text excerpt. Prefer same-buyer examples, separate adjacent industries and long-form analogies, and include a weaker or contrary example. Distinguish the hook pattern from the exact wording. A small search sample shows usage only. Claims of prevalence, virality or conversion require comparable denominators and outcomes. Never use reach as proof of leads.
+
+State which hypothesis changed and which stayed uncertain. Keep market precedent separate from editorial points and first-party results. Archive the original ranking before revising the test. Reuse recent source checks only if the audience, channel, offer and decision still match.
+
 ## Predict before testing
 
 Score the hook in isolation, then score each CTA against the same buyer and objective. Record a reason for each rating and the evidence that would reverse the ranking. Use 0 for absent or contradicted, 1 for implied or partial, 2 for explicit and credible. Use null when evidence is missing. A missing rating leaves the total unknown. Multiply each weight by rating / 2 and sum. Compare within a stage only. Preserve ties. These editorial points prioritize tests. They are neither probabilities nor measured lift.
