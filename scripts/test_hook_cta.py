@@ -14,6 +14,7 @@ SPEC.loader.exec_module(MODULE)
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from cards import render
+from decision import decide
 sys.path.pop(0)
 
 
@@ -77,6 +78,40 @@ class Preflight(unittest.TestCase):
             row["checks"].update(resource="na", delivery="pass", responder="pass")
             self.brief["variants"].append(row)
         self.assertEqual(self.run_case()["cta"]["shortlist"], ["B", "A"])
+
+    def test_engagement_excludes_inquiry_priority(self):
+        self.brief["goal"] = "engagement"
+        self.cta["checks"].update(delivery="pass", responder="pass")
+        other = deepcopy(self.cta)
+        other["id"] = "C2"
+        other["ratings"].update(value=1, commercial=2)
+        self.brief["variants"].append(other)
+        self.assertEqual(decide(self.brief)["cta"]["candidates"], ["C1"])
+        self.brief["goal"] = "inquiry"
+        self.assertEqual(decide(self.brief)["cta"]["candidates"], ["C1", "C2"])
+
+    def test_profiles_preserve_holds_and_source(self):
+        original = deepcopy(self.brief)
+        out = decide(self.brief)
+        self.assertEqual(out["cta"]["status"], "hold")
+        self.assertEqual(out["cta"]["candidates"], [])
+        self.assertEqual(out["hook"]["status"], "unopposed")
+        self.assertEqual(self.brief, original)
+
+    def test_profile_changes_and_ties(self):
+        other = deepcopy(self.hook)
+        other["id"] = "H2"
+        other["ratings"].update(audience=1, stakes=2)
+        self.brief["variants"].append(other)
+        out = decide(self.brief)["hook"]
+        self.assertEqual(out["status"], "test alternatives")
+        self.assertEqual(out["first"]["balanced"], ["H1"])
+        self.assertEqual(out["first"]["immediate_consequence"], ["H2"])
+        other["ratings"].update(audience=2, stakes=1)
+        self.assertEqual(decide(self.brief)["hook"]["candidates"], ["H1", "H2"])
+        other["ratings"]["stakes"] = 0
+        self.assertEqual(decide(self.brief)["hook"]["status"], "consistent across profiles")
+        self.assertEqual(decide(self.brief)["hook"]["candidates"], ["H1"])
 
     def test_unrated_is_not_zero(self):
         self.hook["ratings"]["stakes"] = None

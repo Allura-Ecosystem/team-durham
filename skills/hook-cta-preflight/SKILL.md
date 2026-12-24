@@ -48,6 +48,14 @@ Use the optional [offline calculator](scripts/preflight.py) with this [example](
 
 Set `goal` to `engagement` or `inquiry`. Classify CTA `action` by what the viewer must do. A `request_resource` requires both a real resource and a responder. A direct `contact` can omit resource using `na`. A `download` can omit responder. Only `self_service` can omit both. The last two actions cannot win an inquiry test. Judge fit against the stated outcome. For a guide request, verify a voluntary route to ask for help and track qualification separately. Commercial zero cannot win an inquiry test.
 
+## Decide under uncertainty
+
+When choosing between concepts or committing production resources, run `python3 -B scripts/decision.py example.json` or reproduce the [profile comparison](scripts/decision.py) manually. Record the priorities before scoring. Keep both the original ratings and all disqualifications. For video, compare the opening frame and first spoken beat against educational or demonstration formats as well as industry peers. Label analogies and missing visual evidence.
+
+Compare the balanced hook with buyer recognition and immediate consequence. Compare the balanced CTA with reader utility and qualified inquiry. These are example priorities for an inquiry campaign. For engagement, omit conclusions about commercial optimization. No eligible option means hold. One option is unopposed. A consistent choice can advance to the next private check. If the lead changes or ties, test the competing approaches and explain the tradeoff. Never count a scenario win as a vote or conversion probability.
+
+In a separate file only, model what would change if a specific dependency were resolved. Clearly label every assumption. Keep the real decision and the hypothetical distinct. A blocked route stays blocked until verified. Record the cheapest observation that would disprove the choice.
+
 ## Test before spending
 
 1. Rehearse the first frame or line in isolation, then separately the closing card. Use simple text cards and synthetic data. Record what a reader thinks the clip is about, who it is for, what they expect after acting, and where they would go. Inspect the first seconds for any mismatch between spoken words, visuals and captions. Check the reward and try the flow privately only within authority. An internal walkthrough is not audience research.
