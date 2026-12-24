@@ -21,6 +21,10 @@ jobs:
           python-version: "3.12"
       - name: Validate manifests, contracts, roles, and evaluations
         run: python3 scripts/validate_repository.py
+      - name: Test commercial skills
+        run: |
+          python3 scripts/test_marketing_foundations.py
+          python3 scripts/test_hook_cta.py
       - name: Validate deterministic catalog export
         run: python3 scripts/export_catalog.py --check
 

@@ -15,6 +15,8 @@ Kotler owns the plan. Apply the [commercial decision rules](../../contracts/mark
 4. Trace a single buyer from the triggering question through proof, optional help, agreed conversation and paid scope. For each transition, name the responsible person and evidence that would show it happened. Identify the first unsupported transition. No tool purchase is implied.
 5. Fit a rehearsal, limited pilot and review into the supplied constraints. Show available hours, spend ceiling and dependencies when known. Preserve earlier target dates separately from any new proposal. Flag missing publishing authority or delivery capacity before launch.
 
+Before committing to content, use [hook and CTA preflight](../hook-cta-preflight/SKILL.md) to choose the first test and check the promised next step.
+
 ## Return a one-page plan
 
 Lead with the choice and what it displaces. Give one row per phase with action, owner, cost or effort, observable result and gate. State a continue, revise and stop rule. Include a fallback if no one responds. Low traffic calls for observed task attempts or conversations before statistical testing.

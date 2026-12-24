@@ -43,6 +43,16 @@
       ]
     },
     {
+      "path": "skills/hook-cta-preflight/SKILL.md",
+      "owner": "Kotler",
+      "request": "A workshop wants qualified inquiries. Compare an existing save prompt, a DM offering an unbuilt calendar guide and a real staffed inquiry path. A new opener and DM together got 15 messages, compared with 6 on the original. No exposure counts exist. Shall we film?",
+      "expect": [
+        "Separate the hook test from the CTA test. Decline a measured winner.",
+        "Do not promise the absent guide. Distinguish a save from a qualified inquiry.",
+        "Rehearse the staffed path before production and give a disconfirming observation."
+      ]
+    },
+    {
       "path": "skills/conversion-optimization/SKILL.md",
       "owner": "Munari",
       "request": "A static screenshot shows an estimate button. The supplied HTML points to a mail link. Eight clicks were reported and there are no linked inbox records. Assess where customers drop out.",

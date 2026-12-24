@@ -19,8 +19,8 @@ this candidate. Live latency, model capability, output quality, and cost remain
 unmeasured; validate those with representative tasks before calling it faster.
 
 The marketing foundations candidate contains fictional behavioral checks for
-the seven skills and their handoffs. Run each scenario in a fresh context with
+the eight skills and their handoffs. Run each scenario in a fresh context with
 only its stated permissions. Review the response against every expectation and
 preserve failures separately from structural results. Run
 `python3 scripts/test_marketing_foundations.py` to check local routing links
-and the shipped calculator. These tests do not measure model behavior.
+and the pricing calculator. Run `python3 scripts/test_hook_cta.py` for offline ranking and gate checks. These tests do not measure model behavior.

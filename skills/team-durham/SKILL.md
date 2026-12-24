@@ -1,6 +1,6 @@
 ---
 name: team-durham
-description: "Use Team Durham, a multi-agent brand production team for Codex. Trigger when activating Kotler, Aaker, Glaser, Ogilvy, Rand, Munari, Tufte, or the Team Durham brand pipeline; when choosing customers, offers, prices, channels, conversion tests, interactive demos or free resources, when creating or validating a client brand; when using STP before pixels; or when routing work through brand strategy, naming, visual direction, brand kit, QA, memory, and final reporting."
+description: "Use Team Durham, a multi-agent brand production team for Codex. Trigger when activating Kotler, Aaker, Glaser, Ogilvy, Rand, Munari, Tufte, or the Team Durham brand pipeline; when choosing customers, offers, prices, channels, hooks, calls to action, conversion tests, interactive demos or free resources, when creating or validating a client brand; when using STP before pixels; or when routing work through brand strategy, naming, visual direction, brand kit, QA, memory, and final reporting."
 ---
 
 # Team Durham
@@ -100,9 +100,12 @@ Route by the decision the user needs. Apply the [commercial decision rules](../.
 | What work can we promise? | [offer-architecture](../offer-architecture/SKILL.md) | Aaker |
 | What fee covers this unit of work? | [pricing-strategy](../pricing-strategy/SKILL.md) | Aaker |
 | Which route to market should we test first? | [marketing-strategy](../marketing-strategy/SKILL.md) | Kotler |
+| Which opening and next step warrant a test before making content? | [hook-cta-preflight](../hook-cta-preflight/SKILL.md) | Kotler |
 | Where does the current experience make an action difficult? | [conversion-optimization](../conversion-optimization/SKILL.md) | Munari, read-only |
 | How can a buyer explore a decision safely? | [interactive-marketing](../interactive-marketing/SKILL.md) | Kotler, with Rand for approved prototyping |
 | What can a buyer take away and use independently? | [lead-magnet-studio](../lead-magnet-studio/SKILL.md) | Ogilvy after strategy and voice approval, Kotler for planning |
+
+For promotional content, run [hook and CTA preflight](../hook-cta-preflight/SKILL.md) after defining the audience and offer and before the script, recording, design or media spend. Reuse a current result for the same audience, goal, channel, promise, asset and route. Reopen changed dependencies. Keep the existing strategy and approval gates.
 
 ## Pipeline
 
