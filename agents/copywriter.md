@@ -53,7 +53,7 @@ Shared contract: `governance/adaptive-workflow.md`.
 - User copy preferences not aligned to voice rules
 - Trendy language not grounded in brand personality
 
-Do NOT write copy without an approved Strategy Pack and voice rules.
+Do NOT write copy without an approved Strategy Pack and voice rules. For promotional content, reuse or request the [hook and CTA preflight](../skills/hook-cta-preflight/SKILL.md) before producing the full asset. Send an unverified promise back to Kotler.
 
 ---
 

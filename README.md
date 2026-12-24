@@ -39,7 +39,7 @@ Optional Allura Brain access adds scoped context and outcome retention. Its avai
 
 ## Marketing foundations
 
-Start with one decision. For example, ask “Where does a visitor who just finished our demo go for help?” or “What would it cost to deliver one review, including revisions?” The seven [marketing skills and owners](skills/team-durham/SKILL.md#marketing-foundations) share [evidence and handoff rules](contracts/marketing-foundations.md). They can be used independently. A proposal does not authorize publication, customer contact or a commercial commitment.
+Start with one decision. For example, ask “Where does a visitor who just finished our demo go for help?” or “What would it cost to deliver one review, including revisions?” Before making marketing content, use [hook and CTA preflight](skills/hook-cta-preflight/SKILL.md) to compare openings, verify the promised action and plan a fair test. The eight [marketing skills and owners](skills/team-durham/SKILL.md#marketing-foundations) share [evidence and handoff rules](contracts/marketing-foundations.md). They can be used independently. A proposal does not authorize publication, customer contact or a commercial commitment.
 
 ## Canonical roles
 

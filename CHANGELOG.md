@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-24
+
+### Added
+- Hook and CTA preflight before marketing production, with separate attention
+  and action rankings, delivery checks and private test design. The offline
+  calculator scores declared judgments and keeps blocked candidates out of the shortlist.
+- Industry evidence checks and a sensitivity analysis for competing editorial priorities.
+
 ## [0.5.0] - 2026-12-24
 
 ### Added

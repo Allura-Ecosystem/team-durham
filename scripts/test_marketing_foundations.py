@@ -18,7 +18,7 @@ class MarketingFoundations(unittest.TestCase):
         guide = (ROOT / "skills/team-durham/SKILL.md").read_text()
         rows = guide.split("## Marketing foundations\n", 1)[1].split("\n## ", 1)[0]
         routes = {case["path"]: case["owner"] for case in cases["prompts"] if "owner" in case}
-        self.assertEqual(len(routes), 7)
+        self.assertEqual(len(routes), 8)
         for path, owner in routes.items():
             with self.subTest(path=path):
                 skill = ROOT / path

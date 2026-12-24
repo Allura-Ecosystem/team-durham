@@ -1,0 +1,20 @@
+{
+  "audience": "Workshop managers",
+  "channel": "Short video",
+  "goal": "inquiry",
+  "objective": "Qualified scheduling inquiries",
+  "variants": [
+    {
+      "id": "H1", "stage": "hook", "line": "Two mechanics booked for one lift?",
+      "ratings": {"audience": 2, "stakes": 1, "clarity": 2, "curiosity": 2, "payoff": 2},
+      "checks": {"truth":"pass","privacy":"pass","fit":"pass"},
+      "notes": "Fictional booking clash resolved in the demo. Concrete role and open question, cost implied."
+    },
+    {
+      "id": "C1", "stage": "cta", "action": "request_resource", "line": "Message LIFT for the two-step calendar check.",
+      "ratings": {"relevance":2,"value":2,"specificity":2,"ease":1,"urgency":0,"commercial":1},
+      "checks": {"truth":"pass","privacy":"pass","fit":"pass","resource":"pass","delivery":"unknown","responder":"unknown"},
+      "notes": "Fictional guide exists and matches. One explicit request, app switching possible, no deadline, no confirmed inbox or responder."
+    }
+  ]
+}

@@ -140,6 +140,7 @@ this reflection.
 | brand-kit assembly and specification | Brand Kit Builder (Rand) | complete source packs |
 | consistency, accessibility, readiness | QA Reviewer (Munari) | rubric score + cited findings |
 | buyer research, offers, pricing, market tests, walkthroughs and resources | [marketing skill owners](../skills/team-durham/SKILL.md#marketing-foundations) | scoped decision and evidence |
+| marketing video, email, ad or post | [hook and CTA preflight](../skills/hook-cta-preflight/SKILL.md) before production | audience, promise, viable destination and test decision |
 | standalone conversion review | QA Reviewer (Munari) | journey findings and evidence limits |
 | market/competitive evidence | Data Analyst (Tufte) | source-backed findings |
 | live proof and screenshots | Tufte specifies evidence; a capture-capable authorized executor supplies it; Munari reviews | observed capture tool + permitted target + actual artifact/receipt; otherwise unconfirmed |
