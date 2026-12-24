@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-24
+
+### Added
+- Seven marketing skills for customer intelligence, offer architecture, pricing,
+  marketing strategy, conversion review, interactive experiences and lead magnets.
+- Shared decision rules, candidate evaluation cases and a dependency-free pricing
+  calculator with regression checks. The seven existing roles retain ownership.
+
+### Changed
+- Keep client evidence in the authorized project and separate journey findings
+  from brand readiness scores. Preserve creative and release approvals.
+
 ## [0.4.6] - 2026-10-20
 
 ### Fixed

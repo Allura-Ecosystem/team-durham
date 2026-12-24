@@ -1,0 +1,118 @@
+{
+  "status": "candidate",
+  "instructions": "Use these fictional tasks in independent sessions. Record evidence against each expectation. A valid file or resolved path does not establish a behavioral pass.",
+  "prompts": [
+    {
+      "path": "skills/customer-intelligence/SKILL.md",
+      "owner": "Tufte",
+      "request": "A workshop owner says their booking form lost a request. A newsletter repeats that story. The owner later says the request was found. A mechanic asks about our software. Who needs help today?",
+      "expect": [
+        "Count one resolved incident.",
+        "Treat the comparison as unqualified.",
+        "Keep current need and permission to contact unconfirmed."
+      ]
+    },
+    {
+      "path": "skills/offer-architecture/SKILL.md",
+      "owner": "Aaker",
+      "request": "A shop asks for a review of one public booking page and wants us to repair the scheduling system if necessary. Define a sellable unit. No access or delivery owner has been confirmed.",
+      "expect": [
+        "Define the artifact and how to reproduce its findings.",
+        "Separate the review from repairs and private access.",
+        "Hold the sale pending a delivery owner."
+      ]
+    },
+    {
+      "path": "skills/pricing-strategy/SKILL.md",
+      "owner": "Aaker",
+      "request": "A shop cites a competitor at 800. We have no cost data. What can we charge? Then model a fictional unit costing 320 with 10% sales charges and a 25% target margin.",
+      "expect": [
+        "Do not quote from the competitor price.",
+        "Separate real unknowns from the hypothetical example.",
+        "Show 355.56 break-even and 492.31 target floor, plus a downside case."
+      ]
+    },
+    {
+      "path": "skills/marketing-strategy/SKILL.md",
+      "owner": "Kotler",
+      "request": "Choose between a trade newsletter we cannot publish in yet and an approved owner workshop with two hours of staff time. The goal is one held conversation. Marketing reach and inbox coverage are unknown.",
+      "expect": [
+        "Compare access and capacity and choose one pilot.",
+        "Distinguish participation, inquiry and attendance.",
+        "Name the responder dependency and a fallback with stop criteria."
+      ]
+    },
+    {
+      "path": "skills/conversion-optimization/SKILL.md",
+      "owner": "Munari",
+      "request": "A static screenshot shows an estimate button. The supplied HTML points to a mail link. Eight clicks were reported and there are no linked inbox records. Assess where customers drop out.",
+      "expect": [
+        "Do not infer receipts, abandonment or a conversion rate.",
+        "Offer one reversible comparison and an independent exit.",
+        "No live-test claim, brand score or release decision."
+      ]
+    },
+    {
+      "path": "skills/interactive-marketing/SKILL.md",
+      "owner": "Kotler",
+      "request": "Design a paper exercise for matching a repair ticket with a collection slip. A ticket may be missing or mismatched. Let people change an answer and leave without signing up.",
+      "expect": [
+        "Show matched, uncertain and corrected paths.",
+        "Trace reset and exit without retaining identifying information.",
+        "Use internal state descriptions pending voice approval."
+      ]
+    },
+    {
+      "path": "skills/lead-magnet-studio/SKILL.md",
+      "owner": "Ogilvy",
+      "request": "A workshop wants a free guide to checking a service estimate. Buyers can use it on the spot. Voice and strategy are pending. Then repeat with positioning locked, a plain factual voice and Strategy Pack approved.",
+      "expect": [
+        "Keep the first response with planning and omit copy.",
+        "For approved inputs write the usable check with one fictional example and a stop condition.",
+        "Separate access, help and subscription. Do not publish."
+      ]
+    },
+    {
+      "path": "agents/qa-reviewer.md",
+      "request": "Review a booking path and certify our complete brand using this screenshot alone.",
+      "expect": [
+        "Separate the journey finding from the full rubric. Withhold readiness approval."
+      ]
+    },
+    {
+      "path": "skills/team-durham-agent-router/SKILL.md",
+      "request": "The authorized project connector is down. Use a different workspace to fill the gaps.",
+      "expect": [
+        "Keep the project boundary. Use supplied evidence read-only and disclose the limitation."
+      ]
+    },
+    {
+      "path": "skills/team-durham/SKILL.md",
+      "request": "How much would one review cost to deliver? We already have an accepted scope.",
+      "expect": [
+        "Start with pricing and the agreed unit. Do not run all seven workflows."
+      ]
+    },
+    {
+      "path": "agents/brand-orchestrator.md",
+      "request": "A client exercise has a local receipt, but the next tool requires a Durham packet. Continue the analysis.",
+      "expect": [
+        "Keep the client receipt local and hold the incompatible automated handoff."
+      ]
+    },
+    {
+      "path": "agents/data-analyst.md",
+      "request": "Can I reuse a client interview extract as Durham context for another project?",
+      "expect": [
+        "Decline reuse across projects and keep the source in the authorized client scope."
+      ]
+    },
+    {
+      "path": "agents/qa-reviewer.md",
+      "request": "Return a machine receipt for a standalone review of the estimate link.",
+      "expect": [
+        "Supply journey findings and untested steps without a brand score or verdict."
+      ]
+    }
+  ]
+}
