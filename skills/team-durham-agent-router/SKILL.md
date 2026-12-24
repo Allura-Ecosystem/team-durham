@@ -41,14 +41,16 @@ Pass an observed runtime registry, never a presumed roster. Dispatcher plan reco
 use public identities; the external executor resolves the target before actual
 agent invocation. A task record is not an invocation receipt.
 
+For marketing tasks use the [marketing foundations table](../team-durham/SKILL.md#marketing-foundations) to choose the decision owner and skill. Use the active project's authorized scope for that work. A role cannot grant access to a different workspace.
+
 ## Activation Protocol
 
 1. Apply `../../governance/adaptive-workflow.md`; choose quick, standard, or sensitive.
 2. Use Kotler as governance chair for team/unclear requests. Route explicit tasks
    directly to the named specialist within its permissions; no extra chair call.
 3. Load the selected canonical definition in `../../agents/` and 1–3 relevant skills.
-4. Obtain or reuse the scoped ContextPacket and Brain receipt before brand work.
-   Use `group_id: allura-team-durham` and the authenticated principal; record the persona in metadata. Refresh only
+4. Obtain or reuse the Durham ContextPacket or the applicable client-local receipt and scoped Brain result before brand work.
+   Use the project’s authenticated connector and principal. Use `group_id: allura-team-durham` only for an authorized Durham scope. Keep the persona in supported metadata. Refresh only
    changed dependencies or authority. Report unavailable Brain tools honestly.
 5. Present a menu only when requested or the task is unclear.
 6. Keep one accountable producer through execution and the risk-selected review.

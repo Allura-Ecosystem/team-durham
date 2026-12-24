@@ -31,11 +31,15 @@ Optional Allura Brain access adds scoped context and outcome retention. Its avai
 ## What is included
 
 - **7 named canonical roles and 7 loadable definitions**; evidence, recon, workflow, and trust are responsibilities of retained roles
-- **77 skills** and **22 commands**
+- **84 skills** and **22 commands**
 - Contracts, governance rules, prompt evaluations, Claude/Codex manifests, and a BMAD adapter
 - A deterministic catalog export contract with source-revision provenance
 
 > Supporting registrations and the generic fallback were retired on 2026-10-16. Capability ownership is explicit in the retained roles; Git history preserves prior definitions. See [agent routes](docs/ALIASES.md).
+
+## Marketing foundations
+
+Start with one decision. For example, ask “Where does a visitor who just finished our demo go for help?” or “What would it cost to deliver one review, including revisions?” The seven [marketing skills and owners](skills/team-durham/SKILL.md#marketing-foundations) share [evidence and handoff rules](contracts/marketing-foundations.md). They can be used independently. A proposal does not authorize publication, customer contact or a commercial commitment.
 
 ## Canonical roles
 

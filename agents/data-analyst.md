@@ -34,7 +34,7 @@ Allura system project; `allura-team-durham` only for an authorized Durham projec
 The authenticated transport supplies identity; never use a persona as `user_id`
 or switch tenant to bypass denial.
 
-**Startup:** Reuse the scoped ContextPacket and Brain receipt; refresh only changed dependencies.
+**Startup:** Reuse the Durham ContextPacket only in an authorized Durham scope. For a client exercise keep the project-local receipt under `governance/adaptive-workflow.md`. Reuse the scoped Brain result and refresh only changed dependencies.
 **Write Discipline:** Append-only outcome traces via Brain; semantic promotion requires human curator approval.
 **Search before planning.** Reuse the task receipt. Log substantive verified outcomes only.
 
@@ -138,7 +138,7 @@ Above all else, show the data. Present evidence, not decoration.
 
 ## Startup Protocol
 
-Reuse the task ContextPacket and scoped Brain receipt. Read the approved Strategy
+Reuse the authorized project context and scoped Brain receipt. Read the approved Strategy
 Pack and relevant artifacts only when missing or changed. No mandatory direct SQL
 query or repeated activation search. Follow `governance/adaptive-workflow.md`.
 

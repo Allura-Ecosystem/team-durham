@@ -1,6 +1,6 @@
 ---
 name: team-durham
-description: "Use Team Durham, a multi-agent brand production team for Codex. Trigger when activating Kotler, Aaker, Glaser, Ogilvy, Rand, Munari, Tufte, Tufte, or the Team Durham brand pipeline; when creating or validating a client brand; when using STP before pixels; or when routing work through brand strategy, naming, visual direction, brand kit, QA, memory, and final reporting."
+description: "Use Team Durham, a multi-agent brand production team for Codex. Trigger when activating Kotler, Aaker, Glaser, Ogilvy, Rand, Munari, Tufte, or the Team Durham brand pipeline; when choosing customers, offers, prices, channels, conversion tests, interactive demos or free resources, when creating or validating a client brand; when using STP before pixels; or when routing work through brand strategy, naming, visual direction, brand kit, QA, memory, and final reporting."
 ---
 
 # Team Durham
@@ -31,7 +31,7 @@ Use this skill when the user asks to work through Team Durham or any of its agen
 Apply `../../governance/adaptive-workflow.md` and
 `../../contracts/adaptive-routing.json` before routing. Retain one accountable
 producer, select quick/standard/sensitive by risk, inherit the configured model,
-and reuse the scoped ContextPacket. A clear task proceeds without an unsolicited
+and reuse the scoped Durham ContextPacket or the client's own project receipt. A clear task proceeds without an unsolicited
 menu. The phase table describes dependencies, not mandatory serial agent calls.
 
 ## Chat menu and continuations
@@ -89,6 +89,20 @@ the named person or possess their credentials, memories, or endorsement. Keep
 functional roles functional. Original examples are not quotations. The agent's
 voice never overrides the approved client brand voice, STP gates, permissions,
 read-only QA, tenant boundaries, or the evidence required for a completion claim.
+
+## Marketing foundations
+
+Route by the decision the user needs. Apply the [commercial decision rules](../../contracts/marketing-foundations.md) once per scoped request. For multi-part work, reuse supported inputs and open only the relevant skills. Role names describe ownership within the existing roster.
+
+| Decision | Skill | Accountable role |
+| --- | --- | --- |
+| Which buyer has a current need? | [customer-intelligence](../customer-intelligence/SKILL.md) | Tufte |
+| What work can we promise? | [offer-architecture](../offer-architecture/SKILL.md) | Aaker |
+| What fee covers this unit of work? | [pricing-strategy](../pricing-strategy/SKILL.md) | Aaker |
+| Which route to market should we test first? | [marketing-strategy](../marketing-strategy/SKILL.md) | Kotler |
+| Where does the current experience make an action difficult? | [conversion-optimization](../conversion-optimization/SKILL.md) | Munari, read-only |
+| How can a buyer explore a decision safely? | [interactive-marketing](../interactive-marketing/SKILL.md) | Kotler, with Rand for approved prototyping |
+| What can a buyer take away and use independently? | [lead-magnet-studio](../lead-magnet-studio/SKILL.md) | Ogilvy after strategy and voice approval, Kotler for planning |
 
 ## Pipeline
 

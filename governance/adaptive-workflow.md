@@ -43,6 +43,13 @@ explicit authority within their scope before execution.
 
 ## Hydrate once, refresh affected dependencies
 
+The following ContextPacket contract applies within an authorized Durham workspace.
+For a separately authorized client exercise, use only that project's authenticated
+connector and project-local evidence receipt. Never encode client evidence in a
+Durham packet or switch to a Durham tenant. When the project cannot supply its own
+authorized context, stay read-only with supplied evidence, report limitations and
+hold any work requiring the missing authority.
+
 Tufte supplies a tenant- and project-scoped ContextPacket v1.1 with `hydrated_at`,
 `source_revision`, dependency revisions, authority references, and Brain status.
 If Tufte was not actually invoked, report local hydration only. Reuse this

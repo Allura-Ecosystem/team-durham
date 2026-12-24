@@ -1,6 +1,6 @@
 {
   "name": "team-durham",
-  "version": "0.4.6",
+  "version": "0.5.0",
   "description": "Team Durham for Codex: discoverable workflow skills, referenced role guidance, and brand governance.",
   "author": {
     "name": "Team Durham"
@@ -10,11 +10,12 @@
   "interface": {
     "displayName": "Team Durham",
     "shortDescription": "A multi-agent brand production team for Codex.",
-    "longDescription": "Team Durham packages a complete design-team harness for brand production: Kotler, Aaker, Glaser, Ogilvy, Rand, Munari, Tufte, seven named agents with folded evidence and governance responsibilities, shared skills, orchestration commands, governance rules, and persona research. Use it to take client briefs through strategy, naming, visual direction, brand kit assembly, QA, memory, and delivery.",
+    "longDescription": "Team Durham packages a complete design-team harness for brand production: Kotler, Aaker, Glaser, Ogilvy, Rand, Munari, Tufte, seven named agents with folded evidence and governance responsibilities, shared skills, orchestration commands, governance rules, and persona research. Plan offers, pricing, conversion tests and useful customer resources. Use it to take client briefs through strategy, naming, visual direction, brand kit assembly, QA, memory, and delivery.",
     "developerName": "Team Durham",
     "category": "Design",
     "capabilities": [
       "Brand Strategy",
+      "Marketing Planning",
       "Design Production",
       "Agent Routing",
       "Governance"

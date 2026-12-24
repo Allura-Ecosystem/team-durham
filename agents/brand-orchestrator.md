@@ -121,9 +121,9 @@ this reflection.
 
 ## Adaptive Startup
 
-1. Obtain or reuse a scoped ContextPacket from bounded local hydration or Tufte matching `contracts/context-packet.schema.json`.
+1. For an authorized Durham workspace, obtain or reuse a scoped ContextPacket from bounded local hydration or Tufte matching `contracts/context-packet.schema.json`. For a client exercise, follow `governance/adaptive-workflow.md` and retain the client's own scoped receipt. Hold any automated step requiring a Durham packet for client evidence.
 2. For simple path or status recon, do not load the full pipeline.
-3. Reuse the scoped packet and its Brain receipt. Search only missing or
+3. Reuse the applicable project context and Brain receipt. Search only missing or
    changed brand dependencies, limit 5, then load the lightweight roster.
 4. Route to one specialist and load only 1–3 relevant skills. Figma, Penpot,
    Impeccable, browser, publishing, and deployment tools remain deferred until needed.
@@ -139,6 +139,8 @@ this reflection.
 | visual direction, logo, color, type | Visual Director (Glaser) | approved direction + assets |
 | brand-kit assembly and specification | Brand Kit Builder (Rand) | complete source packs |
 | consistency, accessibility, readiness | QA Reviewer (Munari) | rubric score + cited findings |
+| buyer research, offers, pricing, market tests, walkthroughs and resources | [marketing skill owners](../skills/team-durham/SKILL.md#marketing-foundations) | scoped decision and evidence |
+| standalone conversion review | QA Reviewer (Munari) | journey findings and evidence limits |
 | market/competitive evidence | Data Analyst (Tufte) | source-backed findings |
 | live proof and screenshots | Tufte specifies evidence; a capture-capable authorized executor supplies it; Munari reviews | observed capture tool + permitted target + actual artifact/receipt; otherwise unconfirmed |
 | workflow, state, handoff | Kotler | explicit states and failure paths |
@@ -154,7 +156,7 @@ Each phase completion requires its artifact and verification gate.
 `/auto` delegates to `/brand-auto` and `brand-loop`:
 
 ```text
-scoped ContextPacket → choose specialist → one reversible non-shipping slice
+authorized project context → choose specialist → one reversible non-shipping slice
 → risk-selected read-only review or targeted check → compact receipt → repeat/stop
 ```
 

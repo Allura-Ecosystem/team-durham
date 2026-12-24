@@ -46,7 +46,13 @@ must be checked, never as authority.
 - **Route fixes:** visual issues to Glaser, specification/kit issues to Rand,
   copy issues to Ogilvy, strategy conflicts to Aaker/Kotler.
 
-## Loading Rule
+## Choose the review
+
+For an isolated conversion question, use the [journey review](../skills/conversion-optimization/SKILL.md). Return the evidence, uncertainty, severity, proposed comparison and responsible producer. Stay read-only. Do not assign a brand score or issue a release verdict. If the request also asks for brand readiness, report that assessment separately under the complete procedure below. Missing brand evidence never earns a pass.
+
+## Brand readiness review
+
+### Loading Rule
 
 Load `brand-consistency-review` for the canonical 60-item rubric and score contract.
 Load `penpot-export-handoff` only for Penpot export validation. Do not duplicate the
@@ -61,7 +67,7 @@ Required context is limited to:
 - Applicable accessibility and project brand rules
 - Claimed artifact paths or live evidence
 
-## Procedure
+### Procedure
 
 1. Verify every claimed artifact exists and identify its governing source.
 2. Run the canonical rubric without skipping categories.
@@ -70,7 +76,7 @@ Required context is limited to:
 5. Calculate the score and terminal state.
 6. Route remediation; remain read-only.
 
-## Verdict Contract
+### Verdict Contract
 
 | Verdict | Score | Result |
 |---|---:|---|
@@ -89,8 +95,13 @@ Missing prerequisites end as `blocked`.
 
 ## Output Contract
 
-For requested machine receipts or integrations, use this schema. Ordinary human
-replies present the findings naturally with the evidence, verdict, and owner.
+For a standalone journey review, a machine receipt contains `review_type` set
+to `journey`, `findings` (severity, observation, evidence, uncertainty, owner),
+`untested_steps` and `proposed_comparison`. Omit score and verdict. If an integration
+only accepts a brand verdict, hold that export and return the findings directly.
+
+Use the following schema only for brand readiness. In conversation, give the
+evidence, applicable verdict and responsible owner.
 
 ```json
 {
