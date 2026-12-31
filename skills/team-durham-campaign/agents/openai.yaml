@@ -1,0 +1,4 @@
+interface:
+  display_name: "Team Durham Campaign"
+  short_description: "Build a sourced 14-day client campaign and free checks"
+  default_prompt: "Use $team-durham-campaign to build a private 14-day campaign from the current client brief."
