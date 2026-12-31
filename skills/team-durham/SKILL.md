@@ -103,6 +103,7 @@ Route by the decision the user needs. Apply the [commercial decision rules](../.
 | Which opening and next step warrant a test before making content? | [hook-cta-preflight](../hook-cta-preflight/SKILL.md) | Kotler |
 | Where does the current experience make an action difficult? | [conversion-optimization](../conversion-optimization/SKILL.md) | Munari, read-only |
 | How can a buyer explore a decision safely? | [interactive-marketing](../interactive-marketing/SKILL.md) | Kotler, with Rand for approved prototyping |
+| How do we turn a client brief into a 14-day campaign? | [team-durham-campaign](../team-durham-campaign/SKILL.md) | Kotler coordinates the pilot, free checks and private review |
 | What can a buyer take away and use independently? | [lead-magnet-studio](../lead-magnet-studio/SKILL.md) | Ogilvy after strategy and voice approval, Kotler for planning |
 
 For promotional content, run [hook and CTA preflight](../hook-cta-preflight/SKILL.md) after defining the audience and offer and before the script, recording, design or media spend. Reuse a current result for the same audience, goal, channel, promise, asset and route. Reopen changed dependencies. Keep the existing strategy and approval gates.
