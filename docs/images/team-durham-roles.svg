@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="475" viewBox="0 0 900 475" role="img" aria-labelledby="title desc" font-family="IBM Plex Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Who does what?</title>
+<desc id="desc">Kotler, Tufte and Aaker guide strategy. Ogilvy, Glaser and Rand produce the kit. Munari reviews it independently.</desc>
+<rect x="0" y="0" width="900" height="475" rx="0" fill="#1A2B4A" stroke="none" stroke-width="3"/>
+<rect x="40" y="35" width="35" height="6" rx="0" fill="#E85A3C" stroke="none" stroke-width="3"/>
+<text x="89" y="45" font-size="18" font-weight="700" fill="#B9D4E9" text-anchor="start" letter-spacing="2">TEAM DURHAM</text>
+<text x="38" y="98" font-size="44" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-1">Who does what?</text>
+<text x="42" y="163" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Strategy</text>
+<path d="M42 181h382" stroke="#5B8DB8" stroke-width="2" fill="none"/>
+<text x="42" y="224" font-size="23" font-weight="700" fill="#D6EEDA" text-anchor="start" letter-spacing="0">Kotler</text>
+<text x="152" y="224" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Coordinates the brief</text>
+<text x="42" y="273" font-size="23" font-weight="700" fill="#D6EEDA" text-anchor="start" letter-spacing="0">Tufte</text>
+<text x="152" y="273" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Checks the evidence</text>
+<text x="42" y="322" font-size="23" font-weight="700" fill="#D6EEDA" text-anchor="start" letter-spacing="0">Aaker</text>
+<text x="152" y="322" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Defines positioning</text>
+<text x="470" y="163" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Production</text>
+<path d="M470 181h382" stroke="#5B8DB8" stroke-width="2" fill="none"/>
+<text x="470" y="224" font-size="23" font-weight="700" fill="#D6EEDA" text-anchor="start" letter-spacing="0">Ogilvy</text>
+<text x="580" y="224" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Writes the copy</text>
+<text x="470" y="273" font-size="23" font-weight="700" fill="#D6EEDA" text-anchor="start" letter-spacing="0">Glaser</text>
+<text x="580" y="273" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Sets visual direction</text>
+<text x="470" y="322" font-size="23" font-weight="700" fill="#D6EEDA" text-anchor="start" letter-spacing="0">Rand</text>
+<text x="580" y="322" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Assembles the kit</text>
+<g transform="translate(789 68) scale(.64)">
+<g transform="rotate(-12 -40 44)">
+<rect x="-58" y="-54" width="89" height="105" rx="4" fill="#5B8DB8" stroke="#1A2B4A" stroke-width="3"/>
+</g>
+<rect x="-42" y="-55" width="89" height="112" rx="4" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="3"/>
+<rect x="-30" y="-42" width="65" height="58" rx="0" fill="#1A2B4A" stroke="none" stroke-width="3"/>
+<circle cx="-7" cy="-13" r="18" fill="#E85A3C" stroke="none" stroke-width="3"/>
+<path d="M-7 5L12 -31 29 5Z" stroke="none" stroke-width="0" fill="#D6EEDA"/>
+<path d="M-28 29h50M-28 40h30" stroke="#1A2B4A" stroke-width="4" fill="none"/>
+<g transform="translate(46 46) rotate(25)">
+<rect x="-11" y="-65" width="22" height="76" rx="4" fill="#D6EEDA" stroke="#1A2B4A" stroke-width="3"/>
+<rect x="-11" y="-45" width="22" height="56" rx="4" fill="#5B8DB8" stroke="#1A2B4A" stroke-width="3"/>
+<rect x="-11" y="-24" width="22" height="35" rx="4" fill="#E85A3C" stroke="#1A2B4A" stroke-width="3"/>
+<circle cx="0" cy="0" r="4" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="2"/>
+</g>
+
+</g>
+<rect x="0" y="360" width="900" height="115" rx="0" fill="#DCE9F3" stroke="none" stroke-width="3"/>
+<g transform="translate(81 415) scale(.53)">
+<rect x="-56" y="-49" width="100" height="105" rx="6" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="3"/>
+<rect x="-43" y="-36" width="74" height="40" rx="0" fill="#DCE9F3" stroke="none" stroke-width="3"/>
+<path d="M-43 4l22 -27 13 14 9 -9L31 4Z" stroke="none" stroke-width="0" fill="#5B8DB8"/>
+<circle cx="15" cy="-26" r="6" fill="#E85A3C" stroke="none" stroke-width="3"/>
+<path d="M-41 19h56M-41 33h42" stroke="#1A2B4A" stroke-width="4" fill="none"/>
+<g transform="translate(29 13) scale(0.98)">
+<path d="M19 19L47 47" stroke="#1A2B4A" stroke-width="14" fill="none"/>
+<path d="M22 22L47 47" stroke="#E85A3C" stroke-width="7" fill="none"/>
+<circle cx="0" cy="0" r="30" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="4"/>
+<circle cx="0" cy="0" r="22" fill="#DCE9F3" stroke="none" stroke-width="3"/>
+<path d="M-14 0Q-13 -12 0 -14" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+</g>
+
+</g>
+<text x="142" y="406" font-size="26" font-weight="700" fill="#1A2B4A" text-anchor="start" letter-spacing="0">Independent review</text>
+<text x="142" y="443" font-size="23" font-weight="400" fill="#1A2B4A" text-anchor="start" letter-spacing="0">Munari reports issues. The original creators make the fixes.</text>
+</svg>

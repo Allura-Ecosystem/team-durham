@@ -16,22 +16,18 @@ For broader brand work, supply the audience, objective, approved strategy, and s
 
 ## How Team Durham operates
 
-```text
-Brief and relevant context
-  → Approved audience, positioning, and brand truth
-  → Specialist production
-  → Independent QA and producer corrections
-  → Authorized delivery with evidence and remaining limits
-```
+[![Agree on the audience and positioning, create copy and visuals, then review the kit independently. Creators fix issues before a person authorizes sharing.](docs/images/team-durham-workflow.svg)](docs/images/team-durham-workflow.svg)
 
-This describes a full brand-production route. Smaller tasks reuse approved inputs and use checks suited to their risk. Strategy precedes visual production; QA reports findings without changing the artifact. Protected actions, external delivery, and semantic memory promotion retain human approval requirements.
+For a full brand kit, agree on the audience and positioning before creating the copy and visuals. An independent reviewer flags problems for the creators to fix. The handoff includes evidence and any remaining limits. Smaller tasks can reuse approved inputs and focus on the checks they need.
+
+People authorize external delivery, protected actions and promotion to approved knowledge.
 
 Optional Allura Brain access adds scoped context and outcome retention. Its availability and any successful write must be reported from actual receipts. Neither a role definition nor a diagram establishes that agents ran or that every decision was retained.
 
 ## What is included
 
 - **7 named canonical roles and 7 loadable definitions**; evidence, recon, workflow, and trust are responsibilities of retained roles
-- **84 skills** and **22 commands**
+- **85 skills** and **22 commands**
 - Contracts, governance rules, prompt evaluations, Claude/Codex manifests, and a BMAD adapter
 - A deterministic catalog export contract with source-revision provenance
 
@@ -42,6 +38,8 @@ Optional Allura Brain access adds scoped context and outcome retention. Its avai
 Start with one decision. For example, ask “Where does a visitor who just finished our demo go for help?” or “What would it cost to deliver one review, including revisions?” Before making marketing content, use [hook and CTA preflight](skills/hook-cta-preflight/SKILL.md) to compare openings, verify the promised action and plan a fair test. The eight [marketing skills and owners](skills/team-durham/SKILL.md#marketing-foundations) share [evidence and handoff rules](contracts/marketing-foundations.md). They can be used independently. A proposal does not authorize publication, customer contact or a commercial commitment.
 
 ## Canonical roles
+
+[![Kotler coordinates, Tufte checks evidence and Aaker defines positioning. Ogilvy writes, Glaser directs visuals and Rand assembles the kit. Munari independently reports issues.](docs/images/team-durham-roles.svg)](docs/images/team-durham-roles.svg)
 
 | Definition | Persona | Responsibility |
 | --- | --- | --- |
